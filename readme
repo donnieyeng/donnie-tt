@@ -1,0 +1,31 @@
+# 2024/2025 Academic Year Timetable
+
+This project recreates a school timetable using HTML and CSS, emphasizing semantic HTML for accessibility and clean styling for readability.
+
+## 🗓️ Timetable Preview
+
+(Please replace this text with a descriptive alt text for your image, e.g., "Screenshot of the 2024/2025 Academic Year Timetable for Years 7-11, showing daily schedules from Monday to Friday with specific subjects and break times.")
+
+## 🚀 Key Features
+
+* **Semantic HTML Structure:** Utilizes `<table>`, `<thead>`, `<tbody>`, `<th>` (with `scope`), and `<td>` elements to provide a logical and accessible structure.
+* **Cell Merging:** Employs `rowspan` and `colspan` attributes to accurately represent merged cells as seen in the original timetable.
+* **CSS Styling:** Implements custom CSS for a clean, centered layout with distinct styles for headers, content, breaks, and end-of-day activities.
+* **Fixed Layout:** Designed with a fixed layout for clear readability, not optimized for responsiveness.
+
+## ✅ Accessibility Considerations
+
+* **`<th>` with `scope`:** Table header cells (`<th>`) are used for both column and row headers, with `scope="col"` and `scope="row"` attributes respectively. This helps screen readers associate the correct header with each data cell, improving navigation for visually impaired users.
+* **Semantic Table Elements:** The use of `<thead>` and `<tbody>` clearly delineates the table's header and content sections, aiding assistive technologies in parsing the table structure.
+* **Alt Text:** The `README.md` file includes placeholder text for descriptive `alt` text for the timetable preview image, crucial for screen reader users.
+
+## 🛠️ Implementation Details
+
+* **HTML:** `index.html` contains the structured table data.
+* **CSS:** `style.css` handles all the visual styling.
+* **File Structure:** All project files are organized within a single folder, as specified.
+
+## 💡 Validation
+
+* **HTML Validation:** The `index.html` file has been validated using the W3C Markup Validation Service.
+* **CSS Validation:** The `style.css` file has been validated using the W3C CSS Validation Service.
